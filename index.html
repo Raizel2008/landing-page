@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sweet Cravings | Artisanal Bakery &amp; Desserts</title>
-  <!-- Google Fonts: Roboto (Matches Odin Project specification) -->
+  <!-- Google Fonts: Roboto (Matches The Odin Project specification) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,700;0,900;1,300&display=swap" rel="stylesheet">
-
+  
   <style>
     /* =========================================
        1. CSS Reset & Custom Variables
@@ -22,6 +22,7 @@
     }
 
     :root {
+      /* Warm Bakery Color Palette (WCAG AA Accessible Contrast) */
       --bg-dark: #3E2723;         /* Deep Espresso Brown */
       --bg-quote: #F5EFE6;        /* Warm Cream / Vanilla */
       --bg-card: #FFF8F0;         /* Soft Ivory */
@@ -44,6 +45,7 @@
       background-color: #FFFFFF;
     }
 
+    /* Reusable centered container */
     .container {
       max-width: 1100px;
       margin: 0 auto;
@@ -145,6 +147,7 @@
       object-fit: cover;
     }
 
+    /* Buttons */
     .btn {
       display: inline-block;
       font-size: 18px;
@@ -202,11 +205,16 @@
       border: 4px solid var(--accent-primary);
       border-radius: 16px;
       margin-bottom: 16px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 56px;
+      overflow: hidden;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
       transition: transform 0.2s ease;
+    }
+
+    .card-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .card:hover .card-box {
@@ -370,13 +378,14 @@
     <div class="hero container">
       <div class="hero-content">
         <h1>Indulge in Pure Sweet Cravings</h1>
-        <p>Handcrafted artisanal cakes, gooey brownies, delicate macarons, and freshly brewed coffee made daily with love and the finest ingredients.</p>
+        <p>Handcrafted artisanal cakes, gooey brownies, chewy chocolate chip cookies, and freshly brewed iced coffee made daily with love.</p>
         <a href="#order" class="btn btn-primary">Order Today</a>
       </div>
       <div class="hero-image-container">
         <img 
           src="images/sweet-cravings-table.jpg" 
-          alt="A rustic wooden table covered with a berry Victoria sponge cake, chocolate chip cookies, fudgy brownies, colorful macarons, mini cheesecakes, and two cups of latte art." 
+          onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=900&q=80';"
+          alt="A rustic wooden table covered with a berry sponge cake, chocolate chip cookies, fudgy brownies, colorful macarons, mini cheesecakes, and two cups of latte art." 
           class="hero-img"
         >
       </div>
@@ -390,24 +399,35 @@
       <h2>Our Signature Creations</h2>
       <div class="cards-container">
         <article class="card">
-          <div class="card-box" aria-hidden="true">🎂</div>
-          <h3>Berry Sponge Cake</h3>
-          <p>Three layers of vanilla sponge, whipped cream, and fresh organic berries.</p>
+          <div class="card-box">
+            <img src="images/cake.jpg" alt="Slice of rich two-layer dark chocolate fudge cake topped with chocolate curls on a black plate">
+          </div>
+          <h3>Chocolate Fudge Cake</h3>
+          <p>Moist two-layer dark chocolate sponge frosted with rich ganache and chocolate curls.</p>
         </article>
+
         <article class="card">
-          <div class="card-box" aria-hidden="true">🍪</div>
-          <h3>Artisanal Cookies</h3>
-          <p>Crisp-edged, chewy chocolate chip cookies and delicate French macarons.</p>
+          <div class="card-box">
+            <img src="images/cookies.jpg" alt="Plate of freshly baked golden brown chocolate chip cookies">
+          </div>
+          <h3>Chocolate Chip Cookies</h3>
+          <p>Golden, crisp-edged, and soft-centered cookies loaded with semi-sweet chocolate chips.</p>
         </article>
+
         <article class="card">
-          <div class="card-box" aria-hidden="true">🍫</div>
-          <h3>Sea Salt Brownies</h3>
-          <p>Rich, fudgy dark chocolate squares finished with flaky sea salt.</p>
+          <div class="card-box">
+            <img src="images/brownies.jpg" alt="Batch of freshly sliced fudgy chocolate chip brownies on parchment paper">
+          </div>
+          <h3>Fudgy Choco Brownies</h3>
+          <p>Dense, crackle-top dark chocolate brownie squares studded with melty chocolate chips.</p>
         </article>
+
         <article class="card">
-          <div class="card-box" aria-hidden="true">☕</div>
-          <h3>Specialty Lattes</h3>
-          <p>Velvety espresso paired with steamed milk to complement every bite.</p>
+          <div class="card-box">
+            <img src="images/coffee.jpg" alt="Tall glass of iced coffee latte with swirled milk and ice cubes">
+          </div>
+          <h3>Iced Coffee Latte</h3>
+          <p>Bold espresso poured over chilled milk and ice for a smooth, refreshing pairing.</p>
         </article>
       </div>
     </section>
@@ -416,7 +436,7 @@
     <section id="review" class="quote-section">
       <div class="container quote-container">
         <blockquote>
-          <p>"Every bite from Sweet Cravings tastes like pure comfort. Their triple-layer berry sponge cake and sea salt brownies were the highlight of our family celebration!"</p>
+          <p>"Every bite from Sweet Cravings tastes like pure comfort. Their dark chocolate fudge cake and crackle-top brownies paired with an iced latte were the highlight of our afternoon!"</p>
           <footer>— Clara Mendoza, Verified Pastry Lover</footer>
         </blockquote>
       </div>

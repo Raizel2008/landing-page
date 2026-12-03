@@ -9,9 +9,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,700;0,900;1,300&display=swap" rel="stylesheet">
   
   <style>
-    /* =========================================
-       1. CSS Reset & Custom Variables
-       ========================================= */
     *,
     *::before,
     *::after {
@@ -21,15 +18,15 @@
     }
 
     :root {
-      --bg-dark: #3E2723;         /* Deep Espresso Brown */
-      --bg-quote: #F5EFE6;        /* Warm Cream / Vanilla */
-      --bg-card: #FFF8F0;         /* Soft Ivory */
-      --accent-primary: #C85A32;  /* Warm Terracotta / Caramel */
-      --accent-hover: #A84522;    /* Deeper Caramel Hover */
-      --text-light: #FFFDF9;      /* Crisp Cream White */
-      --text-muted: #EFEBE9;      /* Soft Latte Tint */
-      --text-dark: #2C1A16;       /* Rich Dark Cocoa */
-      --text-secondary: #5D4037;  /* Medium Roast Brown */
+      --bg-dark: #3E2723;
+      --bg-quote: #F5EFE6;
+      --bg-card: #FFF8F0;
+      --accent-primary: #C85A32;
+      --accent-hover: #A84522;
+      --text-light: #FFFDF9;
+      --text-muted: #EFEBE9;
+      --text-dark: #2C1A16;
+      --text-secondary: #5D4037;
     }
 
     html {
@@ -56,9 +53,6 @@
       padding: 0 20px;
     }
 
-    /* =========================================
-       2. Header & Navigation (Side-by-Side)
-       ========================================= */
     .hero-wrapper {
       background-color: var(--bg-dark);
       color: var(--text-light);
@@ -97,9 +91,6 @@
       color: #FDBA74;
     }
 
-    /* =========================================
-       3. Hero Section (Side-by-Side Layout)
-       ========================================= */
     .hero {
       display: flex;
       align-items: center;
@@ -160,9 +151,6 @@
       background-color: var(--accent-hover);
     }
 
-    /* =========================================
-       4. Information / Menu Section (4 in 1 Row)
-       ========================================= */
     .info-section {
       padding-top: 48px;
       padding-bottom: 64px;
@@ -222,9 +210,6 @@
       color: var(--text-secondary);
     }
 
-    /* =========================================
-       5. Quote / Testimonial Section
-       ========================================= */
     .quote-section {
       background-color: var(--bg-quote);
       padding: 64px 0;
@@ -250,9 +235,6 @@
       color: var(--text-secondary);
     }
 
-    /* =========================================
-       6. Call to Action Section
-       ========================================= */
     .cta-section {
       padding-top: 56px;
       padding-bottom: 56px;
@@ -290,9 +272,6 @@
       background-color: rgba(255, 255, 255, 0.15);
     }
 
-    /* =========================================
-       7. Footer
-       ========================================= */
     .footer {
       background-color: var(--bg-dark);
       color: var(--text-muted);
@@ -391,4 +370,26 @@
     <section id="review" class="quote-section">
       <div class="container quote-container">
         <blockquote>
-          <p>"Every bite from Sweet Cravings tastes like pure comfort. Their
+          <p>"Every bite from Sweet Cravings tastes like pure comfort. Their dark chocolate fudge cake and crackle-top brownies paired with an iced latte were the highlight of our afternoon!"</p>
+          <footer>— Clara Mendoza, Verified Pastry Lover</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Section 4: Call to Action -->
+    <section id="order" class="cta-section container">
+      <div class="cta-banner">
+        <div class="cta-text">
+          <h2>Craving something sweet right now?</h2>
+          <p>Join our Sweet Rewards club and get 15% off your first box!</p>
+        </div>
+        <a href="#menu" class="btn btn-outline">Claim 15% Off</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">Copyright &copy; Sweet Cravings 2026 &bull; Built for The Odin Project</footer>
+
+</body>
+</html>
